@@ -1,6 +1,6 @@
 # SortLab – Interactive Sorting Simulator
 
-**Demo video:** [Watch the demonstration](REPLACE_WITH_VIDEO_URL)
+**Demo video:** [Watch the demonstration](https://youtu.be/JeCKkxjFXAA?si=qhZca0Y9rDo466d6)
 
 SortLab is a Python desktop application that helps students understand sorting algorithms through animated bars and live operation counters.
 
